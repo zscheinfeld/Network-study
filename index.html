@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<!--[if lt IE 7]>      <html class="no-js lt-ie9 lt-ie8 lt-ie7"> <![endif]-->
+<!--[if IE 7]>         <html class="no-js lt-ie9 lt-ie8"> <![endif]-->
+<!--[if IE 8]>         <html class="no-js lt-ie9"> <![endif]-->
+<!--[if gt IE 8]>      <html class="no-js"> <!--<![endif]-->
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <title></title>
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
+        <div class="interface">
+        <div class="top-section">
+          <h1>Library of Voices</h1>
+          <label>
+            Filter Authors
+            <select id="nodeFilterSelect">
+              <option value="">All Poets</option>
+              <option value="American">American</option>
+              <option value="Argentine">Argentine</option>
+              <option value="Chilean">Chilean</option>
+              <option value="Irish">Irish</option>
+              <option value="Japanese">Japanese</option>
+              <option value="Lebanese-American">Lebanese-American</option>
+              <option value="Mojave American">Mojave American</option>
+              <option value="Swedish">Swedish</option>
+            </select>
+          </label>
+          <br />
+          <br />
+          <label>
+            Filter Connections
+            <div>
+              <label>
+                <input type="checkbox" name="edgesFilter" value="readTogether" checked="" />
+                Have <span style="color: #FF5050">read together</span> 
+              </label>
+            </div>
+            <div>
+              <label>
+                <input type="checkbox" name="edgesFilter" value="introducedOther" checked="" />
+                Have <span style="color: #5EB5F3">introduced an event by the other</span>
+              </label>
+            </div>
+            <div>
+              <label>
+                <input type="checkbox" name="edgesFilter" value="readOther" checked="" />
+                Have <span style="color: #27B715">read poems written by the other</span>
+              </label>
+            </div>
+          </label>
+          <br />
+        </div>
+        <div class="canvas-wrapper">
+          <div id="mynetwork"></div>
+        </div>
+      </div>
+        
+        <script src="https://visjs.github.io/vis-network/standalone/umd/vis-network.min.js" async defer></script>
+        <script src="script.js" async defer></script>
+    </body>
+</html>
+
+

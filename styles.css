@@ -1,0 +1,39 @@
+*{
+  margin: 0px;
+  box-sizing: border-box;
+}
+
+#mynetwork {
+    height: 100%;
+    border: 1px solid lightgray;
+  }
+@font-face {
+  font-family: Post;
+  src: url("Post\ Grotesk\ Book.otf");
+}
+
+
+  body {
+    font-family:Post;
+  }
+  code {
+    font-family:
+      source-code-pro, Menlo, Monaco, Consolas, "Courier New", monospace;
+  }
+
+  .interface{
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    padding: 48px;
+  }
+
+  .canvas-wrapper{
+    height: 75%;
+  }
+
+  .top-section{
+    height: 25%;
+    margin-bottom: 24px;
+  }
+  
